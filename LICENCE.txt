@@ -1,0 +1,50 @@
+CARNET — LICENCE
+================
+
+Application : Carnet (fichier Chiffrement militaire.html)
+Éditeur : Vauban-Solutions
+Date : 10 décembre 2026
+
+Mise à disposition gratuite
+---------------------------
+Cette application est fournie gratuitement à l'Armée française par
+Vauban-Solutions. Aucune somme, redevance ni contrepartie d'aucune sorte
+n'est due à Vauban-Solutions pour son utilisation.
+
+Modification et diffusion autorisées
+------------------------------------
+L'Armée française est autorisée à utiliser, copier, installer, adapter,
+modifier et diffuser librement cette application, en tout ou partie,
+dans sa version d'origine comme dans une version modifiée.
+
+Ces modifications et cette diffusion peuvent être faites :
+  - sans contrepartie financière ni d'aucune autre nature ;
+  - sans demande ni autorisation préalable à Vauban-Solutions ;
+  - sans obligation d'informer Vauban-Solutions des modifications
+    apportées ou de la diffusion effectuée.
+
+Redistribution complète obligatoire après modification
+------------------------------------------------------
+Les versions de l'application ne sont pas compatibles entre elles : la
+façon dont le texte du livre est lu fait partie de la clé. Un message
+chiffré avec une version peut donc être illisible avec une autre.
+
+Toute modification, même minime, oblige à rediffuser la version complète
+de l'application à l'ensemble des utilisateurs, qui doivent tous
+remplacer l'ancienne version par la nouvelle avant tout nouvel échange.
+Ne faites jamais cohabiter deux versions différentes entre des
+utilisateurs qui échangent des messages.
+
+Absence de garantie
+-------------------
+L'application est fournie « en l'état », sans garantie d'aucune sorte.
+Vauban-Solutions ne pourra être tenue responsable des conséquences de son
+utilisation, de ses modifications ou de sa diffusion. Il appartient à
+l'utilisateur de vérifier qu'elle convient à l'usage qu'il en fait.
+
+Composant tiers
+---------------
+L'application intègre pdf.js 3.11.174 (Mozilla), distribué sous licence
+Apache 2.0. Cette licence s'applique à ce composant et sa mention doit
+être conservée en cas de modification ou de diffusion :
+https://www.apache.org/licenses/LICENSE-2.0
